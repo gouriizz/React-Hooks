@@ -1,25 +1,23 @@
-import logo from './logo.svg';
+/*import "./Home";
 import './App.css';
 
+
+import {createContext}  from "react"
 function App() {
+
+  const context = createContext();
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <context.Provider valur={"Gouri"}>
+
+<div>
+      <Home />
     </div>
+    </context.Provider>
   );
 }
 
 export default App;
+export {context};
+
+*/
